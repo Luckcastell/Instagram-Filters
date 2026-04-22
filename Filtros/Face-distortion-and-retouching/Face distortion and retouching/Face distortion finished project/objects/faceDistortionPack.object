@@ -1,0 +1,759 @@
+{
+  "modelName": "master3_d_object_model",
+  "name": "faceDistortionPack",
+  "identifier": "master3_d_object_model:1A7D5D46-2179-4161-9802-48BCEF404366",
+  "sourceIdentifier": "asset_collection_model:27BDDAF5-35F1-4124-BACC-AA07D86141FF",
+  "animationMask": {
+    "position": false,
+    "rotation": false,
+    "scale": false
+  },
+  "cameraVisibility": "back|front",
+  "globalScaleFactor": 1,
+  "hidden": false,
+  "layerIdentifier": "layer0",
+  "outputVisibility": "preview|capture",
+  "physicsEnabled": false,
+  "tags": [],
+  "transform": {
+    "rx": 0,
+    "ry": 0,
+    "rz": 0,
+    "sx": 1,
+    "sy": 1,
+    "sz": 1,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "children": [
+    {
+      "modelName": "mesh",
+      "name": "eye_l_scale",
+      "identifier": "mesh:F9BD9A14-B36A-405B-8F81-AD6A70B7E660",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:5DF866D2-3C0D-4C88-A712-EA0639F0994D",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:E9738517-4FD3-4715-B938-75DDCA6D8865",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:02119CBE-185A-4F59-BC98-518CD49DA7C6",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:2BE61EF5-A2B7-4413-BD80-87FCC9476FB2"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "eye_l_z",
+      "identifier": "mesh:9C7155AF-C2CA-43B1-B4FF-1D8CAE7BBACE",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:D57B0B8B-D25D-4140-B500-29848BC375E3",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:ADFB5160-95C4-4686-B2E0-5A6C1EAA8F66",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:E0FB1292-BA3D-4831-9FE9-C484EC0879A2",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:36BBBB32-6F16-45DC-A4BB-5E9E8F993A12"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "eye_r_scale",
+      "identifier": "mesh:6C4FBEA5-DD12-4B7C-A5DE-36A63B7D8E9D",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:0F2160E7-E234-4722-A131-9AC1F6640710",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:0243724F-AB96-432D-89BA-5E05F71C01B4",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:4291365B-0695-4240-97D4-37C0C5F7E066",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:832D89B6-0CC8-4031-A31C-70AE119A006F"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "eye_r_z",
+      "identifier": "mesh:DFE94CEC-BC08-4FED-97A2-39A1A54036F3",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:68B8CB42-1904-4A4A-8D08-ED8AA5502ADC",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:E8BFAAEC-8899-46B4-8487-F3C6F7D813A3",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:FD344193-D95A-4A1D-BC0E-83AC3EE520DE",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:20F1C281-A75F-457B-ACB2-89676DC35F62"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "nose_scale",
+      "identifier": "mesh:EC6DF4C1-8C02-45A6-B067-552D097148FD",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:480A02EC-0537-4023-BF61-AE88F53B4C3F",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:59C13CF5-3FF0-4269-98B9-D11C1875C6C0",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:5D3A931E-3EA4-456A-B354-8A31C0EE4AD3",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:8E9E2639-B67F-42E7-8B1D-8B5D56303F89"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "nose_z",
+      "identifier": "mesh:13D18505-7153-4A95-A344-6D9D142308AC",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:1540AA04-2B11-4B28-B7B2-84B38CB0B7AA",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:BD9920D6-2700-49F8-87E9-3A124F562BF6",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:B5326681-C02A-4B95-8805-1D427D9B5E19",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:55A56144-DE2F-4AE0-B4BA-FA6880BF8A75"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "mouth_scale",
+      "identifier": "mesh:4652BDD5-E5CD-434E-ADE2-84B06E692F7F",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:2911BC86-9567-4FF3-BF9F-BE2337F55FD3",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:40A592B9-83FB-4FFA-866F-0A9349874DD6",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:DCE909FB-2AC0-4DFB-811B-D6A9C021C20A",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:563E24F7-C070-4499-A89B-A2E12EC89CF6"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "chin_scale",
+      "identifier": "mesh:EF2ECCA6-9B0D-49D9-BF07-696ED37237B6",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:FDA4B459-925A-4BA7-A929-B67F4052AADD",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:427A583C-8C85-4DB2-9EC3-F2DBB67B7C41",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:8C45BC3F-FDA9-4272-9120-689D70F60B40",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:030D87F9-54B6-43A4-93BD-5E88326EB8A6"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "forehead_scale",
+      "identifier": "mesh:CDD6151B-0875-41D6-B0B8-8DF3EDF340E4",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:5B72854B-DACB-4BCF-9F17-D4597E6231E5",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:74145419-2A5A-46A6-9C38-F036A12BCD04",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:24178DBB-3B75-4EE1-817F-C8554C281602",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:B13758F6-D941-40F5-A311-039BFCDA68A2"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "square",
+      "identifier": "mesh:353F2075-AA71-475F-BAD5-515D070F530A",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:632791AE-3A1F-466D-8070-F7098EF32A75",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:F03FC866-96ED-4869-868E-4BEC60B6F606",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:9AFA22D5-D3C5-4E63-AC51-3944562B2FF4",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:5F5E3F86-C47A-4BD5-B584-D56CB9473C98"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "triangle",
+      "identifier": "mesh:DEA3C820-F19E-45D8-95AA-DC123750F975",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:2EB78747-8158-437D-8DC8-972D3EFC42FF",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:E6A1DE34-EE0B-4043-98AE-2258CE6514DE",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:31D91BC5-D1AD-40F5-BA2E-BCBAD65AF9F3",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:C551D9EA-EBFF-4399-808D-E4EC76556294"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "drop",
+      "identifier": "mesh:A62C7ADF-6797-436E-9B99-4D92FB2950D3",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:BD3011EB-A788-45D8-9010-1DC047455E6F",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:7F22940D-AD65-4C7B-90E6-8DA925026B57",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:B4D69A88-5673-44AB-B792-717F6276830B",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:A1654171-67CF-4EDE-860F-E8EF533DC659"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "stretch",
+      "identifier": "mesh:0DFA6030-105E-42D2-B995-0B4C692133D7",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:F9D7C6E9-B56B-4DCB-BE2B-49F160BE9CB5",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:6B2BB9BA-D2BC-45BB-80C6-14CD46438E90",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:15B8D043-4FF7-497B-ABF9-8838CD0DB8EA",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:1CAE0D9D-B079-40B8-9E58-D2C23C69C42A"
+        }
+      ]
+    },
+    {
+      "modelName": "mesh",
+      "name": "squash",
+      "identifier": "mesh:E4A5FDE3-8381-42D3-9167-95B731E9B41E",
+      "animationMask": {
+        "position": true,
+        "rotation": true,
+        "scale": true
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:889A6F76-1F22-4A7D-8A80-02AA6C4C26B7",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:D15F99EF-EAA3-4453-8EEA-B9A87096E805",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:CA6FA454-EA3C-42BF-A3B8-0F3EE6E57D81",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_material_model:56030623-F0BE-40CC-84A8-297475A3ACF7",
+              "surfaceGroupIdentifier": ""
+            }
+          ]
+        },
+        {
+          "modelName": "blend_shapes_model",
+          "identifier": "blend_shapes_model:039E8745-9F27-45D5-9373-7AC315757E26"
+        }
+      ]
+    }
+  ]
+}

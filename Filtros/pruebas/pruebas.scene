@@ -1,0 +1,413 @@
+{
+  "modelName": "scene",
+  "identifier": "scene:18-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+  "animationMask": {
+    "position": false,
+    "rotation": false,
+    "scale": false
+  },
+  "cameraVisibility": "back|front",
+  "hidden": false,
+  "outputVisibility": "preview|capture",
+  "physicsEnabled": false,
+  "tags": [],
+  "transform": {
+    "rx": 0,
+    "ry": 0,
+    "rz": 0,
+    "sx": 1,
+    "sy": 1,
+    "sz": 1,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "children": [
+    {
+      "modelName": "device",
+      "name": "Device",
+      "identifier": "device:74-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+      "animationMask": {
+        "position": false,
+        "rotation": false,
+        "scale": false
+      },
+      "cameraVisibility": "back|front",
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "children": [
+        {
+          "modelName": "camera",
+          "name": "Camera",
+          "identifier": "camera:76-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+          "animationMask": {
+            "position": false,
+            "rotation": false,
+            "scale": false
+          },
+          "cameraVisibility": "back|front",
+          "hidden": false,
+          "layerIdentifier": "layer0",
+          "outputVisibility": "preview|capture",
+          "physicsEnabled": false,
+          "projectionType": "perspective",
+          "tags": [],
+          "transform": {
+            "rx": 0,
+            "ry": 0,
+            "rz": 0,
+            "sx": 1,
+            "sy": 1,
+            "sz": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "updateSource": "gyro",
+          "children": [
+            {
+              "modelName": "focalDistance",
+              "name": "Focal Distance",
+              "identifier": "focalDistance:78-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+              "animationMask": {
+                "position": false,
+                "rotation": false,
+                "scale": false
+              },
+              "cameraVisibility": "back|front",
+              "hidden": false,
+              "layerIdentifier": "layer0",
+              "outputVisibility": "preview|capture",
+              "physicsEnabled": false,
+              "tags": [],
+              "transform": {
+                "rx": 0,
+                "ry": 0,
+                "rz": 0,
+                "sx": 1,
+                "sy": 1,
+                "sz": 1,
+                "x": 0,
+                "y": 0,
+                "z": -0.5361266732215881
+              },
+              "children": [
+                {
+                  "modelName": "ambient_light_source_model",
+                  "name": "ambientLight0",
+                  "identifier": "ambient_light_source_model:84-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                  "animationMask": {
+                    "position": false,
+                    "rotation": false,
+                    "scale": false
+                  },
+                  "cameraVisibility": "back|front",
+                  "color": "0xffffffff",
+                  "hidden": false,
+                  "intensity": 0.20000000298023224,
+                  "layerIdentifier": "layer0",
+                  "outputVisibility": "preview|capture",
+                  "physicsEnabled": false,
+                  "tags": [],
+                  "transform": {
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0,
+                    "sx": 1,
+                    "sy": 1,
+                    "sz": 1,
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                },
+                {
+                  "modelName": "directional_light_source_model",
+                  "name": "directionalLight0",
+                  "identifier": "directional_light_source_model:86-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                  "animationMask": {
+                    "position": false,
+                    "rotation": false,
+                    "scale": false
+                  },
+                  "cameraVisibility": "back|front",
+                  "castShadow": false,
+                  "color": "0xffffffff",
+                  "hidden": false,
+                  "intensity": 0.800000011920929,
+                  "layerIdentifier": "layer0",
+                  "outputVisibility": "preview|capture",
+                  "physicsEnabled": false,
+                  "shadowBias": 0.05000000074505806,
+                  "shadowFrustumDepth": 1,
+                  "shadowFrustumSize": 0.5,
+                  "shadowNear": 0.05,
+                  "shadowSoftness": 0,
+                  "shadowStrength": 1,
+                  "shadowTextureSize": 512,
+                  "tags": [],
+                  "transform": {
+                    "rx": -0.7853981633974483,
+                    "ry": 0.08726646259971647,
+                    "rz": 0,
+                    "sx": 1,
+                    "sy": 1,
+                    "sz": 1,
+                    "x": 0.03,
+                    "y": 0.25,
+                    "z": 0.3
+                  }
+                },
+                {
+                  "modelName": "facetracker",
+                  "name": "faceTracker0",
+                  "identifier": "facetracker:121329-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                  "animationMask": {
+                    "position": false,
+                    "rotation": false,
+                    "scale": false
+                  },
+                  "cameraVisibility": "back|front",
+                  "faceId": 0,
+                  "hidden": false,
+                  "layerIdentifier": "layer0",
+                  "outputVisibility": "preview|capture",
+                  "physicsEnabled": false,
+                  "tags": [],
+                  "transform": {
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0,
+                    "sx": 1,
+                    "sy": 1,
+                    "sz": 1,
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "children": [
+                    {
+                      "modelName": "facehigh",
+                      "name": "faceMesh0",
+                      "identifier": "facehigh:121441-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                      "animationMask": {
+                        "position": false,
+                        "rotation": false,
+                        "scale": false
+                      },
+                      "cameraVisibility": "back|front",
+                      "castShadow": false,
+                      "drawHalo": true,
+                      "eyesMode": "empty",
+                      "faceDistortionMode": "vertex",
+                      "faceId": 0,
+                      "faceMeshResolution": "high",
+                      "hidden": false,
+                      "isMaterialIdentifierEnabled": true,
+                      "layerIdentifier": "layer0",
+                      "materialIdentifier": "blend_shape_to_warp_map_material_model:121731-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                      "mouthMode": "empty",
+                      "outputVisibility": "preview|capture",
+                      "physicsEnabled": false,
+                      "receiveShadow": false,
+                      "renderPass": "warp_pre_processor",
+                      "tags": [],
+                      "transform": {
+                        "rx": 0,
+                        "ry": 0,
+                        "rz": 0,
+                        "sx": 1,
+                        "sy": 1,
+                        "sz": 1,
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "children": [
+                        {
+                          "modelName": "blend_shapes_model",
+                          "identifier": "blend_shapes_model:121443-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                          "children": [
+                            {
+                              "modelName": "blendShape",
+                              "name": "eye_l_scale",
+                              "identifier": "blendShape:121703-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "eye_l_scale",
+                              "prefabIdentifier": "gltf:121561-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "eye_l_z",
+                              "identifier": "blendShape:121705-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "eye_l_z",
+                              "prefabIdentifier": "gltf:121571-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "eye_r_scale",
+                              "identifier": "blendShape:121707-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "eye_r_scale",
+                              "prefabIdentifier": "gltf:121581-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "eye_r_z",
+                              "identifier": "blendShape:121709-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "eye_r_z",
+                              "prefabIdentifier": "gltf:121591-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 0.9571428571428586
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "nose_scale",
+                              "identifier": "blendShape:121711-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "nose_scale",
+                              "prefabIdentifier": "gltf:121601-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "nose_z",
+                              "identifier": "blendShape:121713-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "nose_z",
+                              "prefabIdentifier": "gltf:121611-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "mouth_scale",
+                              "identifier": "blendShape:121715-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "mouth_scale",
+                              "prefabIdentifier": "gltf:121621-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "chin_scale",
+                              "identifier": "blendShape:121717-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "chin_scale",
+                              "prefabIdentifier": "gltf:121631-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "forehead_scale",
+                              "identifier": "blendShape:121719-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "forehead_scale",
+                              "prefabIdentifier": "gltf:121641-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "square",
+                              "identifier": "blendShape:121721-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "square",
+                              "prefabIdentifier": "gltf:121651-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "triangle",
+                              "identifier": "blendShape:121723-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "triangle",
+                              "prefabIdentifier": "gltf:121661-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "drop",
+                              "identifier": "blendShape:121725-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "drop",
+                              "prefabIdentifier": "gltf:121671-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "stretch",
+                              "identifier": "blendShape:121727-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "stretch",
+                              "prefabIdentifier": "gltf:121681-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            },
+                            {
+                              "modelName": "blendShape",
+                              "name": "squash",
+                              "identifier": "blendShape:121729-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "nodeName": "squash",
+                              "prefabIdentifier": "gltf:121691-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+                              "surfaceIndex": 0,
+                              "weight": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "modelName": "microphone_model",
+          "name": "Microphone",
+          "identifier": "microphone_model:80-38f060bf-d386-4a15-8081-cfd5f9910c6c",
+          "animationMask": {
+            "position": false,
+            "rotation": false,
+            "scale": false
+          },
+          "cameraVisibility": "back|front",
+          "disabled": false,
+          "hidden": false,
+          "layerIdentifier": "layer0",
+          "outputVisibility": "preview|capture",
+          "physicsEnabled": false,
+          "previewAudioSource": "default",
+          "tags": [],
+          "transform": {
+            "rx": 0,
+            "ry": 0,
+            "rz": 0,
+            "sx": 1,
+            "sy": 1,
+            "sz": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ]
+    }
+  ]
+}
